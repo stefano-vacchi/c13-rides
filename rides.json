@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T16:54:01.258Z",
-  "count": 132,
+  "generatedAt": "2026-12-14T18:16:31.684Z",
+  "count": 133,
   "items": [
     {
       "id": "rec8EamE2OYCFhici",
@@ -1189,6 +1189,15 @@
       "city": "London",
       "date": "2026-12-13T08:30:00.000Z",
       "link": "https://www.strava.com/clubs/99524/group_events/3558532694575308662/occurrences/FQIW7P2y3LeoueJiHBTUHxQYFBoUEBQ8FAAAHBaAra_ozWgAAA=="
+    },
+    {
+      "id": "recwKWjXQFpmWmFHy",
+      "dealer": "Bike\n  Evo",
+      "country": "Italy",
+      "countryCode": "IT",
+      "city": "Verona",
+      "date": "2026-12-19T09:30:00.000Z",
+      "link": "https://www.strava.com/clubs/99524/group_events/3567522009707035982/occurrences/FQIWnPXNz7iXsYJjHBTUHxQYFCYUEhQ8FAAAHBaAzeDW0WgAAA=="
     }
   ]
 }
